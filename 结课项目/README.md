@@ -35,7 +35,7 @@ flowchart TD
   D -- 合法 --> E[对象创建成功]
   D -- 非法 --> F[抛出 PriceValidationException]
   E --> G[调用特有方法/生成描述]
-  G --> H[保存 toFileString() 到 products.txt (UTF-8)]
+  G --> H[保存到文件 products.txt UTF-8编码]
   H --> I[从文件读取并打印]
   I --> J[测试库存/价格更新]
   J --> K[结束]
@@ -153,3 +153,4 @@ public String getFormattedColor() {
 - 改为 JSON 或 CSV 存储，方便互操作；
 - 增加日志框架替代 `System.out/err`；
 - 添加单元测试（JUnit）来覆盖关键逻辑。
+
