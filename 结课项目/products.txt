@@ -1,0 +1,4 @@
+ELECTRONIC|E001|笔记本电脑|5499.99|50|Dell|XPS 13|24|AC
+ELECTRONIC|E002|智能手机|3999.00|100|Huawei|P50 Pro|12|Battery
+CLOTHING|C001|纯棉T恤|89.90|120|M|蓝色|100%纯棉|男|夏季
+CLOTHING|C002|牛仔夹克|279.00|50|L|深蓝色|棉质牛仔布|女|春秋
